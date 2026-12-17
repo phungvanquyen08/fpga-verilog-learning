@@ -1,3 +1,4 @@
+# Simulation & build artifacts
 *.vcd
 *.vvp
 *.out
@@ -7,6 +8,8 @@
 *.wdb
 *.pb
 
+# IDE & Vivado directories
+.vscode/
 .cache/
 .runs/
 .sim/
